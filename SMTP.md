@@ -44,3 +44,27 @@ data
 .
 250 OK: queued as.
 ```
+
+### localhost | cmd | debug
+```
+midoks@midoks ~ % telnet 127.0.0.1 25
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+220 Anti-spam GT for Coremail System(imail)
+helo m
+250 ok
+auth login 
+334 dXNlcm5hbWU6
+YWRtaW4=
+334 UGFzc3dvcmQ6
+YWRtaW4=
+235 Authentication successful
+mail from:<admin@xxx.com>
+250 Mail OK
+rcpt to:<midoks@163.com>
+250 Mail OK
+```
+
+
+
