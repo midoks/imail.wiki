@@ -64,6 +64,8 @@ mail from:<admin@xxx.com>
 250 Mail OK
 rcpt to:<midoks@163.com>
 250 Mail OK
+data
+354 End data with <CR><LF>.<CR><LF>
 ```
 
 
