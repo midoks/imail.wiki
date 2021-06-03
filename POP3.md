@@ -8,6 +8,6 @@ Escape character is '^]'.
 +OK XMail POP3 Server v1.0 Service Ready(XMail v1.0)
 user 627293072
 +OK
-pass fcgctpacfzbkbdaj
+pass xxxxxx
 +OK
 ```
