@@ -11,3 +11,7 @@ user 627293072
 pass xxxxxx
 +OK
 ```
+
+## list 
+
+获取列表信息
