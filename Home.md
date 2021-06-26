@@ -1,5 +1,7 @@
-Welcome to the imail wiki!
+简单的搭建一个邮件服务，是我的一个愿望。欢迎大家一起交流。
 
+### 邮件配置域名
+- [mail](https://github.com/midoks/imail/wiki/SMTP)
 
 ### 相关协议
 - (pop3) https://tools.ietf.org/html/rfc1939
