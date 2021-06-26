@@ -1,1 +1,12 @@
-# IMAP
+# IMAP CMD
+```
+xx@xx ~ % telnet 127.0.0.1 143
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+* OK [CAPABILITY IMAP4 IMAP4rev1 ID AUTH=PLAIN AUTH=LOGIN AUTH=XOAUTH2 NAMESPACE] imail ready
+B CAPABILITY
+* OK Coremail System IMap Server Ready(imail)
+* CAPABILITY IMAP4rev1 XLIST SPECIAL-USE ID LITERAL+ STARTTLS XAPPLEPUSHSERVICE UIDPLUS X-CM-EXT-1
+B OK CAPABILITY completed
+```
