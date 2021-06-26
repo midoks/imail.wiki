@@ -26,3 +26,15 @@ a list "" *
 * LIST (\HasNoChildren) "/" "Junk"
 a OK LIST completed
 ```
+
+### SELECT
+```
+cc select "Sent Messages"
+* 4438 EXISTS
+* 0 RECENT
+* OK [UIDVALIDITY 1393914013] UID validity status
+* OK [UIDNEXT 4502] Predicted next UID
+* FLAGS (\Answered \Flagged \Deleted \Draft \Seen)
+* OK [PERMANENTFLAGS (\* \Answered \Flagged \Deleted \Draft \Seen)] Permanent flags
+cc OK [READ-WRITE] SELECT complete
+```
