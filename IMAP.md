@@ -14,3 +14,15 @@ C ID ("name" "com.tencent.foxmail" "version" "1.5.2.94526" "vendor" "Tencent Lim
 C OK ID completed
 D LOGIN 627293072@qq "xxxxx" 
 ```
+
+### LIST
+```
+a list "" *
+* LIST (\NoSelect \HasChildren) "/" "&UXZO1mWHTvZZOQ-"
+* LIST (\HasNoChildren) "/" "INBOX"
+* LIST (\HasNoChildren) "/" "Sent Messages"
+* LIST (\HasNoChildren) "/" "Drafts"
+* LIST (\HasNoChildren) "/" "Deleted Messages"
+* LIST (\HasNoChildren) "/" "Junk"
+a OK LIST completed
+```
