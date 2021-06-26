@@ -15,6 +15,22 @@ C OK ID completed
 D LOGIN 627293072 "xxxxx" 
 ```
 
+### SIMPLE CMD
+```
+C CLOSE
+C OK CLOSE Done
+------------
+
+G LOGOUT
+* BYE LOGOUT received
+G OK LOGOUT Completed
+------------
+```
+
+
+
+
+
 ### LIST
 ```
 a list "" *
