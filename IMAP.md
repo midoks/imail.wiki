@@ -12,7 +12,7 @@ B OK CAPABILITY completed
 C ID ("name" "com.tencent.foxmail" "version" "1.5.2.94526" "vendor" "Tencent Limited" "contact" "foxmail@foxmail.com")
 * ID NIL
 C OK ID completed
-D LOGIN 627293072@qq "xxxxx" 
+D LOGIN 627293072 "xxxxx" 
 ```
 
 ### LIST
