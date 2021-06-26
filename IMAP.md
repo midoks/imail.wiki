@@ -38,3 +38,33 @@ cc select "Sent Messages"
 * OK [PERMANENTFLAGS (\* \Answered \Flagged \Deleted \Draft \Seen)] Permanent flags
 cc OK [READ-WRITE] SELECT complete
 ```
+### FETCH
+```
+G FETCH 2 BODY[TEXT]
+* 2 FETCH (BODY[TEXT] {853}
+This is a multi-part message in MIME format.
+
+------=_NextPart_5D0CE15E_8847F2B0_78A0120B
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: base64
+
+c2QKc2QKcwpk
+
+------=_NextPart_5D0CE15E_8847F2B0_78A0120B
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: base64
+
+PGRpdiBzdHlsZT0iZm9udDoxNHB4LzEuNSAnTHVjaWRhIEdyYW5kZScsICflvq7ova/pm4Xp
+u5EnO2NvbG9yOiMzMzM7Ij48cCBzdHlsZT0iZm9udDoxMnB4LzEuNSAnLlNGIE5TIFRleHQn
+O21hcmdpbjowOyI+PGJyPjwvcD48cCBzdHlsZT0iZm9udDoxMnB4LzEuNSAnLlNGIE5TIFRl
+eHQnO21hcmdpbjowOyI+c2Q8L3A+PHAgc3R5bGU9ImZvbnQ6MTJweC8xLjUgJy5TRiBOUyBU
+ZXh0JzttYXJnaW46MDsiPnNkPC9wPjxwIHN0eWxlPSJmb250OjEycHgvMS41ICcuU0YgTlMg
+VGV4dCc7bWFyZ2luOjA7Ij5zPC9wPjxwIHN0eWxlPSJmb250OjEycHgvMS41ICcuU0YgTlMg
+VGV4dCc7bWFyZ2luOjA7Ij5kPC9wPjwvZGl2Pg==
+
+------=_NextPart_5D0CE15E_8847F2B0_78A0120B--
+)
+G OK FETCH Completed
+```
