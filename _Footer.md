@@ -1,2 +1,2 @@
 
-mail protocol [pop3](https://tools.ietf.org/html/rfc1939),[smtp](https://tools.ietf.org/html/rfc5321),[imap](https://tools.ietf.org/html/rfc3501) / mail protocol demo [pop3](https://github.com/midoks/imail/wiki/POP3),[smtp](https://github.com/midoks/imail/wiki/SMTP),[imap](https://github.com/midoks/imail/wiki/IMAP) / Copyright © 2018-∞ midoks
+mail protocol [pop3](https://tools.ietf.org/html/rfc1939),[smtp](https://tools.ietf.org/html/rfc5321),[imap](https://tools.ietf.org/html/rfc3501) / mail protocol demo [pop3](https://github.com/midoks/imail/wiki/POP3),[smtp](https://github.com/midoks/imail/wiki/SMTP),[imap](https://github.com/midoks/imail/wiki/IMAP) / Copyright © 2018-∞ midoks / `欢迎提出问题`
