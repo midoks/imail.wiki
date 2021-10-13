@@ -26,9 +26,6 @@ cd imail
 # 编译主程序，这个步骤会下载所有依赖
 go build imail.go
 ```
-### 配置与运行
-
-默认配置都保存在 conf/app.defined.conf，您永远不需要编辑它。启动时，会生成conf/app.conf，可以编辑修改。
 
 ### 邮件域名配置
 - [域名配置](https://github.com/midoks/imail/wiki/%E9%82%AE%E4%BB%B6%E5%9F%9F%E5%90%8D%E9%85%8D%E7%BD%AE)
