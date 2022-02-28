@@ -30,3 +30,14 @@ go build imail.go
 ### 邮件域名配置
 - [域名配置](https://github.com/midoks/imail/wiki/%E9%82%AE%E4%BB%B6%E5%9F%9F%E5%90%8D%E9%85%8D%E7%BD%AE)
 
+
+## 快速安装
+
+```
+curl -fsSL  https://raw.githubusercontent.com/midoks/imail/master/scripts/install.sh | sh
+```
+
+## 快速开发
+```
+curl -fsSL  https://raw.githubusercontent.com/midoks/imail/master/scripts/install_dev.sh | sh
+```
